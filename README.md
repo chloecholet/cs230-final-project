@@ -248,6 +248,8 @@ pixel.
 
 ## Team
 
-Mathilde built the VMR data pipeline (2D maps and branch graph), added the
-ablation options to the DQN and ran the ablation study. Chloé built the simulator and the Double DQN, ran the toy
-proof of concept and the long-route experiments, and wrote the anti-loop analysis.
+- **Mathilde Esteves:** built the VMR data pipeline (2D maps and branch graph),
+  added the ablation options to the DQN, ran the ablation study and the
+  generalization experiments on AWS.
+- **Chloé Cholet:** built the simulator and the Double DQN, ran the toy proof of
+  concept and the long-route experiments, and wrote the anti-loop analysis.
