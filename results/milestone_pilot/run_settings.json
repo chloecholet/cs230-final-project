@@ -1,0 +1,32 @@
+{
+  "train_models": [
+    "0028",
+    "0029",
+    "0030"
+  ],
+  "test_models": [],
+  "cfg": {
+    "total_steps": 30000,
+    "gamma": 0.99,
+    "lr": 0.0003,
+    "batch_size": 64,
+    "buffer_size": 50000,
+    "warmup_steps": 2000,
+    "eps_start": 1.0,
+    "eps_end": 0.1,
+    "eps_decay_steps": 60000,
+    "tau": 0.005,
+    "grad_clip": 10.0,
+    "hidden": 128,
+    "eval_every_steps": 5000,
+    "seed": 0
+  },
+  "env": {
+    "start_mode": "local",
+    "max_steps": 300,
+    "speed_mm_per_step": 0.2,
+    "robot_radius_mm": 0.0,
+    "lidar_mode": "hybrid",
+    "goal_radius_mm": 0.35
+  }
+}

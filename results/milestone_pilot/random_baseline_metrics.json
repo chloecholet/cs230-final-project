@@ -1,0 +1,8 @@
+{
+  "n_tasks": 30,
+  "success_rate": 0.1,
+  "mean_remaining_fraction": 1.2497293127091689,
+  "contacts_per_100_steps": 11.512047491560935,
+  "mean_steps_success": 163.66666666666666,
+  "mean_distance_2d_success_mm": 25.93333333333332
+}

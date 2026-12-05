@@ -1,0 +1,12 @@
+Ablation summary: long_routes
+
+Final evaluation of the last checkpoint (mean +/- std over seeds).
+
+| Exp | Description | n | Success | Remaining dist. | Contacts/100 | Oscill./100 | Steps (success) | Val. success (last 3) |
+|---|---|---|---|---|---|---|---|---|
+| E5-long | E5 on long routes (up to the full artery) | 3 | 92.8 ± 3.2 | 0.05 ± 0.01 | 10.20 ± 1.57 | 14.66 ± 4.80 | 86 ± 3 | 90.3 ± 7.0 |
+
+Paired comparisons by seed (delta final success, percentage points)
+
+
+With 3 seeds, a difference smaller than about 2 standard deviations is not conclusive.

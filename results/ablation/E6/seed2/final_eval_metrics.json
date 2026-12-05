@@ -1,0 +1,38 @@
+{
+  "n_tasks": 72,
+  "success_rate": 0.9027777777777778,
+  "mean_remaining_fraction": 0.08104802741645278,
+  "contacts_per_100_steps": 47.88321167883212,
+  "oscillations_per_100_steps": 0.12165450121654502,
+  "mean_steps_success": 30.923076923076923,
+  "mean_distance_2d_success_mm": 6.178461538461537,
+  "by_model": {
+    "0028": {
+      "n_tasks": 24,
+      "success_rate": 0.9583333333333334,
+      "mean_remaining_fraction": 0.05266612912635127,
+      "contacts_per_100_steps": 23.80514705882353,
+      "oscillations_per_100_steps": 0.36764705882352944,
+      "mean_steps_success": 34.26086956521739,
+      "mean_distance_2d_success_mm": 6.852173913043475
+    },
+    "0029": {
+      "n_tasks": 24,
+      "success_rate": 1.0,
+      "mean_remaining_fraction": 0.043522221586328964,
+      "contacts_per_100_steps": 0.0,
+      "oscillations_per_100_steps": 0.0,
+      "mean_steps_success": 27.541666666666668,
+      "mean_distance_2d_success_mm": 5.508333333333333
+    },
+    "0030": {
+      "n_tasks": 24,
+      "success_rate": 0.75,
+      "mean_remaining_fraction": 0.1469557315366781,
+      "contacts_per_100_steps": 72.38458280389665,
+      "oscillations_per_100_steps": 0.042354934349851756,
+      "mean_steps_success": 31.166666666666668,
+      "mean_distance_2d_success_mm": 6.211111111111112
+    }
+  }
+}

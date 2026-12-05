@@ -1,0 +1,84 @@
+E5-long analysis
+
+last.pt evaluated on the 120 final tasks of E5-long, seeds [0, 1, 2], mean ± std over seeds. Same 3 arteries as in training.
+
+1. Success (%) by requested start distance (greedy DQN)
+
+| Start | E5 (trained short) | E5-long | Mean actual distance (cm) |
+|---|---|---|---|
+| 3 cm | 100.0 ± 0.0 | 97.2 ± 2.4 | 3.0 |
+| 10 cm | 97.2 ± 2.4 | 97.2 ± 2.4 | 10.0 |
+| 20 cm | 70.8 ± 8.3 | 88.9 ± 2.4 | 19.1 |
+| 40 cm | 34.7 ± 10.5 | 91.7 ± 7.2 | 31.1 |
+| full | 33.3 ± 8.3 | 88.9 ± 8.7 | 34.4 |
+| Total | 67.2 ± 5.9 | 92.8 ± 3.2 | |
+
+Requested distance > route length -> capped at the route length.
+
+2. Successful E5-long episodes (greedy DQN)
+
+| Start | Mean steps | Contacts / 100 steps | Back-and-forth / 100 steps |
+|---|---|---|---|
+| 3 cm | 12.1 | 0.00 | 0.12 |
+| 10 cm | 42.7 | 0.00 | 0.13 |
+| 20 cm | 85.2 | 0.00 | 0.09 |
+| 40 cm | 144.7 | 0.02 | 0.07 |
+| full | 156.6 | 0.02 | 0.07 |
+
+Reference controller: 36/37 outlets reached from the inlet. Full routes solved by both (n=62): DQN steps / reference steps = median 1.00 (min 0.93, max 1.19).
+Outlets missed by the reference: 0030/29.
+2D path length / 3D distance is not a valid efficiency metric (the 2D projection shortens paths).
+
+3. The 26 failures of E5-long (greedy DQN)
+
+Failures stopped by the 800-step limit: 26/26.
+
+| Type | Count |
+|---|---|
+| back-and-forth | 10 |
+| longer loop / other | 9 |
+| pushes against the wall | 7 |
+
+By artery: 0028 = 3, 0029 = 5, 0030 = 18
+
+| Seed | Artery | Outlet | Start | Remaining fraction | Contacts | Back-and-forth | Type |
+|---|---|---|---|---|---|---|---|
+| 0 | 0030 | 15 | 20 cm | 0.44 | 745 | 0 | pushes against the wall |
+| 0 | 0030 | 23 | 3 cm | 0.84 | 0 | 797 | back-and-forth |
+| 0 | 0030 | 23 | 20 cm | 0.16 | 719 | 0 | pushes against the wall |
+| 0 | 0030 | 23 | 40 cm | 0.09 | 0 | 698 | back-and-forth |
+| 0 | 0030 | 23 | full | 0.09 | 0 | 698 | back-and-forth |
+| 0 | 0030 | 29 | 20 cm | 0.61 | 0 | 0 | longer loop / other |
+| 1 | 0028 | 13 | full | 0.41 | 633 | 0 | pushes against the wall |
+| 1 | 0029 | 6 | 40 cm | 0.53 | 704 | 0 | pushes against the wall |
+| 1 | 0029 | 11 | 40 cm | 0.24 | 0 | 0 | longer loop / other |
+| 1 | 0029 | 11 | full | 0.24 | 0 | 0 | longer loop / other |
+| 1 | 0030 | 15 | full | 0.44 | 0 | 655 | back-and-forth |
+| 1 | 0030 | 19 | 20 cm | 0.24 | 0 | 0 | longer loop / other |
+| 1 | 0030 | 27 | 3 cm | 0.84 | 0 | 0 | longer loop / other |
+| 1 | 0030 | 27 | 10 cm | 0.66 | 258 | 258 | longer loop / other |
+| 1 | 0030 | 27 | 20 cm | 0.09 | 716 | 0 | pushes against the wall |
+| 1 | 0030 | 27 | 40 cm | 0.26 | 1 | 695 | back-and-forth |
+| 1 | 0030 | 27 | full | 0.26 | 1 | 695 | back-and-forth |
+| 1 | 0030 | 29 | 40 cm | 0.50 | 0 | 725 | back-and-forth |
+| 1 | 0030 | 29 | full | 0.50 | 0 | 725 | back-and-forth |
+| 2 | 0028 | 13 | 20 cm | 0.68 | 775 | 0 | pushes against the wall |
+| 2 | 0028 | 13 | full | 0.20 | 583 | 0 | pushes against the wall |
+| 2 | 0029 | 11 | 10 cm | 0.96 | 0 | 50 | longer loop / other |
+| 2 | 0029 | 11 | 20 cm | 0.46 | 0 | 34 | longer loop / other |
+| 2 | 0030 | 27 | 20 cm | 0.59 | 0 | 0 | longer loop / other |
+| 2 | 0030 | 27 | 40 cm | 0.36 | 0 | 710 | back-and-forth |
+| 2 | 0030 | 27 | full | 0.36 | 0 | 710 | back-and-forth |
+
+4. Breaking loops (E5-long, same tasks)
+
+| Method | Success (%) | Contacts / 100 steps (successes) | Back-and-forth / 100 steps (successes) | Mean steps (full route, successes) |
+|---|---|---|---|---|
+| DQN (greedy) | 92.8 ± 3.2 | 0.01 | 0.08 | 156.6 |
+| 5 % random actions | 99.2 ± 0.8 | 4.67 | 2.55 | 181.4 |
+| DQN + anti-loop | 100.0 ± 0.0 | 0.09 | 0.24 | 160.6 |
+
+Episodes already solved by the greedy DQN and unchanged with the anti-loop rule: 330/334.
+Control: E5 (trained short) + anti-loop = 80.8 ± 8.7 % (vs 67.2 ± 5.9 % without): the rule does not replace training.
+
+The anti-loop rule is hand-written: it is reported separately from the greedy DQN.

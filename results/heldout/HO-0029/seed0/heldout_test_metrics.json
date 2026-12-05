@@ -1,0 +1,20 @@
+{
+  "n_tasks": 45,
+  "success_rate": 0.8888888888888888,
+  "mean_remaining_fraction": 0.0837541348670969,
+  "contacts_per_100_steps": 20.68161957471599,
+  "oscillations_per_100_steps": 0.043693562481794346,
+  "mean_steps_success": 71.65,
+  "mean_distance_2d_success_mm": 14.329999999999993,
+  "by_model": {
+    "0029": {
+      "n_tasks": 45,
+      "success_rate": 0.8888888888888888,
+      "mean_remaining_fraction": 0.0837541348670969,
+      "contacts_per_100_steps": 20.68161957471599,
+      "oscillations_per_100_steps": 0.043693562481794346,
+      "mean_steps_success": 71.65,
+      "mean_distance_2d_success_mm": 14.329999999999993
+    }
+  }
+}

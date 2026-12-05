@@ -1,0 +1,278 @@
+[
+  {
+    "model_id": "0028",
+    "target_node": 7,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 7,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 7,
+    "start_mode": "local",
+    "start_distance_mm": 30.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 7,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0028",
+    "target_node": 12,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 12,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 12,
+    "start_mode": "local",
+    "start_distance_mm": 30.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 12,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0028",
+    "target_node": 17,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 17,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 17,
+    "start_mode": "local",
+    "start_distance_mm": 30.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 17,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0028",
+    "target_node": 22,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 22,
+    "start_mode": "local",
+    "start_distance_mm": 14.953261112700151
+  },
+  {
+    "model_id": "0028",
+    "target_node": 22,
+    "start_mode": "local",
+    "start_distance_mm": 14.953261112700151
+  },
+  {
+    "model_id": "0028",
+    "target_node": 22,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0029",
+    "target_node": 6,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 6,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 6,
+    "start_mode": "local",
+    "start_distance_mm": 30.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 6,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0029",
+    "target_node": 8,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 8,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 8,
+    "start_mode": "local",
+    "start_distance_mm": 17.624730637912737
+  },
+  {
+    "model_id": "0029",
+    "target_node": 8,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0029",
+    "target_node": 12,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 12,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 12,
+    "start_mode": "local",
+    "start_distance_mm": 18.90056081252569
+  },
+  {
+    "model_id": "0029",
+    "target_node": 12,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0029",
+    "target_node": 16,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 16,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 16,
+    "start_mode": "local",
+    "start_distance_mm": 16.48113804723773
+  },
+  {
+    "model_id": "0029",
+    "target_node": 16,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0030",
+    "target_node": 8,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 8,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 8,
+    "start_mode": "local",
+    "start_distance_mm": 30.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 8,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0030",
+    "target_node": 15,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 15,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 15,
+    "start_mode": "local",
+    "start_distance_mm": 30.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 15,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0030",
+    "target_node": 22,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 22,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 22,
+    "start_mode": "local",
+    "start_distance_mm": 25.231268898662876
+  },
+  {
+    "model_id": "0030",
+    "target_node": 22,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0030",
+    "target_node": 29,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 29,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 29,
+    "start_mode": "local",
+    "start_distance_mm": 27.200831255234682
+  },
+  {
+    "model_id": "0030",
+    "target_node": 29,
+    "start_mode": "full"
+  }
+]

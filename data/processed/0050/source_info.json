@@ -1,0 +1,1 @@
+{"input_centerline_file":"Centerline model_4.vtk","input_quantification_file":"Centerline quantification_1(1).tsv","patient_id":"unverified","graph_source":"tsv_matched_with_relaxed_length_tolerance","tsv_rows":21,"vtk_path_cells":12,"length_tolerance_mm":1.2,"endpoint_tolerance_mm":0.5,"visual_anatomical_validation":"pending"}

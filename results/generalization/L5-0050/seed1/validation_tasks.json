@@ -1,0 +1,138 @@
+[
+  {
+    "model_id": "0028",
+    "target_node": 7,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 7,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 7,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0028",
+    "target_node": 22,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0028",
+    "target_node": 22,
+    "start_mode": "local",
+    "start_distance_mm": 14.953261112700151
+  },
+  {
+    "model_id": "0028",
+    "target_node": 22,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0029",
+    "target_node": 6,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 6,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 6,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0029",
+    "target_node": 16,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 16,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0029",
+    "target_node": 16,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0030",
+    "target_node": 8,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 8,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 8,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0030",
+    "target_node": 29,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 29,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0030",
+    "target_node": 29,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0082",
+    "target_node": 5,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0082",
+    "target_node": 5,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0082",
+    "target_node": 5,
+    "start_mode": "full"
+  },
+  {
+    "model_id": "0082",
+    "target_node": 143,
+    "start_mode": "local",
+    "start_distance_mm": 5.0
+  },
+  {
+    "model_id": "0082",
+    "target_node": 143,
+    "start_mode": "local",
+    "start_distance_mm": 15.0
+  },
+  {
+    "model_id": "0082",
+    "target_node": 143,
+    "start_mode": "full"
+  }
+]

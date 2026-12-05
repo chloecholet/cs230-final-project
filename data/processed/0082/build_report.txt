@@ -1,0 +1,36 @@
+Input centerlines: /mnt/data/Centerline model_17.vtk
+Input TSV: /mnt/data/Centerline quantification_14.tsv
+Graph source: tsv_matched
+Nodes: 144, edges: 143, outlets: 77
+Mask: (192, 220), resolution: 0.1 mm/px, components in 2D union: 1
+Forbidden 2D overlap pairs (including distant recrossings): 523
+PCA/optimized projection sampled false overlaps: 354
+ALWAYS validate anatomical branch segmentation against a 3D Slicer rendering.
+The global lumen mask CAN create false transitions. Only edge_masks plus graph transitions are valid.
+TSV matching errors, if any, do not prove the underlying VTK geometry is invalid.
+TSV matching: 143/143 branch intervals validated
+  Forbidden mask overlap: edges 1 vs 0, 417 pixels outside true junction gates
+  Forbidden mask overlap: edges 2 vs 0, 36 pixels outside true junction gates
+  Forbidden mask overlap: edges 2 vs 1, 218 pixels outside true junction gates
+  Forbidden mask overlap: edges 3 vs 1, 6 pixels outside true junction gates
+  Forbidden mask overlap: edges 3 vs 2, 69 pixels outside true junction gates
+  Forbidden mask overlap: edges 4 vs 3, 36 pixels outside true junction gates
+  Forbidden mask overlap: edges 5 vs 3, 56 pixels outside true junction gates
+  Forbidden mask overlap: edges 5 vs 4, 70 pixels outside true junction gates
+  Forbidden mask overlap: edges 6 vs 4, 33 pixels outside true junction gates
+  Forbidden mask overlap: edges 6 vs 5, 5 pixels outside true junction gates
+  Forbidden mask overlap: edges 7 vs 4, 66 pixels outside true junction gates
+  Forbidden mask overlap: edges 7 vs 5, 5 pixels outside true junction gates
+  Forbidden mask overlap: edges 7 vs 6, 18 pixels outside true junction gates
+  Forbidden mask overlap: edges 8 vs 3, 78 pixels outside true junction gates
+  Forbidden mask overlap: edges 8 vs 4, 53 pixels outside true junction gates
+  Forbidden mask overlap: edges 8 vs 5, 71 pixels outside true junction gates
+  Forbidden mask overlap: edges 8 vs 6, 5 pixels outside true junction gates
+  Forbidden mask overlap: edges 8 vs 7, 5 pixels outside true junction gates
+  Forbidden mask overlap: edges 9 vs 8, 6 pixels outside true junction gates
+  Forbidden mask overlap: edges 10 vs 8, 5 pixels outside true junction gates
+  Forbidden mask overlap: edges 10 vs 9, 8 pixels outside true junction gates
+  Forbidden mask overlap: edges 11 vs 8, 17 pixels outside true junction gates
+  Forbidden mask overlap: edges 11 vs 9, 38 pixels outside true junction gates
+  Forbidden mask overlap: edges 11 vs 10, 90 pixels outside true junction gates
+  Forbidden mask overlap: edges 12 vs 10, 53 pixels outside true junction gates

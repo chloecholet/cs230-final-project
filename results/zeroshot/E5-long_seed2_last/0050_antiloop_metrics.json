@@ -1,0 +1,15 @@
+{
+  "n_tasks": 60,
+  "success_rate": 0.6666666666666666,
+  "mean_remaining_fraction": 0.26592937878967127,
+  "contacts_per_100_steps": 23.984231819910786,
+  "oscillations_per_100_steps": 6.587364708323248,
+  "mean_steps_success": 322.975,
+  "mean_distance_2d_success_mm": 48.365000000000315,
+  "checkpoint": "results/long_routes/E5-long/seed2/last.pt",
+  "model": "0050",
+  "policy": "antiloop",
+  "scale_mode": "absolute",
+  "lidar_mode": "hybrid",
+  "minutes": 2.465012372833341
+}

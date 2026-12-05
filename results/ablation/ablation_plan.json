@@ -1,0 +1,121 @@
+{
+  "common": [
+    "--train-models",
+    "0028",
+    "0029",
+    "0030",
+    "--steps",
+    "200000",
+    "--warmup",
+    "5000",
+    "--eps-decay",
+    "80000",
+    "--buffer-size",
+    "200000",
+    "--gamma",
+    "0.99",
+    "--eval-every",
+    "20000",
+    "--val-per-model",
+    "4",
+    "--val-distances-mm",
+    "4",
+    "8",
+    "--final-eval-per-model",
+    "8",
+    "--final-eval-distances-mm",
+    "3",
+    "6",
+    "10",
+    "--max-steps",
+    "300",
+    "--lidar-mode",
+    "hybrid",
+    "--max-ray-mm",
+    "1.0",
+    "--ray-step-mm",
+    "0.1",
+    "--n-actions",
+    "8",
+    "--threads",
+    "1",
+    "--print-every-episodes",
+    "50"
+  ],
+  "experiments": {
+    "E0": [
+      "Original DDQN (no DRIFT)",
+      [
+        "--reward",
+        "original"
+      ]
+    ],
+    "E1": [
+      "+ oscillation penalty",
+      [
+        "--reward",
+        "original",
+        "--oscillation-penalty",
+        "0.1"
+      ]
+    ],
+    "E2": [
+      "+ memory",
+      [
+        "--reward",
+        "original",
+        "--memory"
+      ]
+    ],
+    "E3": [
+      "oscillation + memory",
+      [
+        "--reward",
+        "original",
+        "--oscillation-penalty",
+        "0.1",
+        "--memory"
+      ]
+    ],
+    "E4": [
+      "E3 + rescaled reward",
+      [
+        "--reward",
+        "shaped",
+        "--oscillation-penalty",
+        "0.1",
+        "--memory"
+      ]
+    ],
+    "E5": [
+      "E4 + centerline guidance",
+      [
+        "--reward",
+        "shaped",
+        "--oscillation-penalty",
+        "0.1",
+        "--memory",
+        "--guidance"
+      ]
+    ],
+    "E6": [
+      "E5 + D4 augmentation + curriculum (Full)",
+      [
+        "--reward",
+        "shaped",
+        "--oscillation-penalty",
+        "0.1",
+        "--memory",
+        "--guidance",
+        "--augment",
+        "--curriculum"
+      ]
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "steps_override": 0
+}
